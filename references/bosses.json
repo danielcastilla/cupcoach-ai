@@ -1,0 +1,55 @@
+{
+  "base": {
+    "Isle I": [
+      "The Root Pack",
+      "Goopy Le Grande",
+      "Hilda Berg",
+      "Cagney Carnation",
+      "Ribby and Croaks"
+    ],
+    "Isle II": [
+      "Baroness Von Bon Bon",
+      "Beppi the Clown",
+      "Djimmi the Great",
+      "Grim Matchstick",
+      "Wally Warbles"
+    ],
+    "Isle III": [
+      "Rumor Honeybottoms",
+      "Captain Brineybeard",
+      "Sally Stageplay",
+      "Werner Werman",
+      "Dr. Kahl's Robot",
+      "Cala Maria",
+      "Phantom Express"
+    ],
+    "Inkwell Hell": [
+      "King Dice",
+      "The Devil"
+    ]
+  },
+  "dlc": [
+    "Glumstone the Giant",
+    "Moonshine Mob",
+    "The Howling Aces",
+    "Mortimer Freeze",
+    "Esther Winchester",
+    "Chef Saltbaker",
+    "Angel and Demon"
+  ],
+  "kingsLeap": [
+    "Pawns",
+    "Knight",
+    "Bishop",
+    "Rook",
+    "Queen"
+  ],
+  "plane": [
+    "Hilda Berg",
+    "Djimmi the Great",
+    "Wally Warbles",
+    "Dr. Kahl's Robot",
+    "Cala Maria",
+    "Esther Winchester"
+  ]
+}
