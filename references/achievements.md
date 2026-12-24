@@ -1,0 +1,2 @@
+# Ranks
+S rank requires Expert and strong results across time, health, parries and super meter. Check fight-specific results criteria. Expert unlocks after completing the base game. Pacifist run-and-gun ranks require avoiding kills. King's Leap uses parries. Track ranks, difficulty, coins and gear separately; ask before revealing secrets.
